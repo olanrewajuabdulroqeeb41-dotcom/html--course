@@ -1,0 +1,50 @@
+button{
+    background-color: black;
+    border: none;
+    border-radius: 2px;
+    color:white;
+    height: 20px;
+    width: 2opx;
+    cursor: pointer;
+    margin: right;
+  }
+  button:hover{
+    background-color: blue;
+  }
+  button:active{
+    color: rgb(255, 204, 127);
+  }
+  .muhammad{
+    background-color: black;
+    color: white;
+    border: none;
+    height: 20px;
+    width: 100px;
+    cursor: pointer;
+    margin: left;
+    border-radius: 2px;
+  }
+  .muhammad:hover{
+    background-color: blueviolet;
+  }
+  .muhammad:active{
+    opacity: 0.8;
+  }
+  .zino{
+    background-color: rgb(255, 255, 0);
+    color: black;
+    border: none;
+    border-radius: 50px;
+    height: 36px;
+    width: 250px;
+    font-weight: bold;
+    cursor: pointer;
+    margin: right;
+
+  }
+  .zino:hover{
+    background-color: brown;
+  }
+  .zino:active{
+    opacity: 0.8;
+  }
